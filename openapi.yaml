@@ -16,7 +16,7 @@ servers:
 paths:
   /projects:
     get:
-      summary: List all projects
+      summary: List all projectsab
       operationId: listProjects
       parameters:
         - name: limit
